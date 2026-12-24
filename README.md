@@ -28,7 +28,7 @@ SD
 T-REC-G.191-202303-I!!SOFT-ZST-E.zip  
 T-REC-G.701-199303-I!!PDF-E.pdf  
 T-REC-H.265-202108-I!!PDF-E.pdf  
-USB_PD  
+USB  
 中国金融集成电路(IC)卡规范PBOC_送审稿  
 
 ## rfid
